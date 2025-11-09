@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Conscientize — Pessoas Cadeirantes</title>
+  <meta name="description" content="Informações, dicas de acessibilidade e formas de apoiar pessoas cadeirantes." />
+  <style>
+    :root{--bg:#f5f7fa;--card:#ffffff;--accent:#0b76ef;--muted:#556;--radius:12px}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;line-height:1.5;margin:0;background:linear-gradient(180deg,var(--bg),#eef3fb);color:var(--muted);-webkit-font-smoothing:antialiased}
+    a{color:var(--accent)}
+    header{background:var(--card);padding:20px 18px;border-bottom:1px solid #e6eefc;position:sticky;top:0;z-index:10}
+    .container{max-width:1000px;margin:28px auto;padding:0 18px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0bd);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav{margin-left:auto}
+    nav a{margin-left:14px;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center}
+    .hero-card{background:var(--card);padding:22px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(8,40,80,0.06)}
+    h1{font-size:1.6rem;margin:0 0 6px;color:#0b2a4a}
+    p.lead{margin:0;color:#334155}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
+    .card{background:var(--card);padding:18px;border-radius:10px;box-shadow:0 4px 12px rgba(8,40,80,0.04)}
+    ul{padding-left:1.1rem}
+    footer{padding:20px 18px;color:#6b7280;background:transparent}
+    .cta{display:inline-block;margin-top:12px;background:var(--accent);color:white;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:700}
+    form > label{display:block;font-weight:600;margin-top:10px}
+    input,textarea,select{width:100%;padding:10px;margin-top:6px;border-radius:8px;border:1px solid #dbe7fb;background:#fbfdff}
+    .screen-reader-only{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+    @media (max-width:800px){.grid{grid-template-columns:1fr}}
+    /* Focus styles for keyboard users */
+    :focus{outline:3px solid rgba(11,118,239,0.18);outline-offset:3px}
+    /* High-contrast mode hint */
+    @media (prefers-contrast:more){:root{--accent:#003c8f}}
+  </style>
+</head>
+<body>
+  <a class="screen-reader-only" href="#main">Pular para o conteúdo</a>
+  <header role="banner">
+    <div class="container" style="display:flex;align-items:center">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">C+</div>
+        <div>
+          <div style="font-weight:800;color:#05203a">Conscientize</div>
+          <div style="font-size:0.85rem;color:#4b5563">Inclusão e respeito | Ações práticas</div>
+        </div>
+      </div>
+      <nav role="navigation" aria-label="Menu principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#dicas">Dicas</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <div class="container">
+      <section class="hero-card hero" aria-labelledby="hero-title">
+        <div>
+          <h1 id="hero-title">Conscientização sobre pessoas cadeirantes</h1>
+          <p class="lead">Informações práticas, mitos desfeitos e ações que você pode tomar hoje para tornar o mundo mais acessível. Tecnologia, comportamento e urbanismo com empatia.</p>
+          <p style="margin-top:12px">Imagem representativa: <strong>substitua pela foto de uma pessoa real e consentida</strong>. Sempre use texto alternativo descritivo.</p>
+          <a class="cta" href="#dicas">Ver dicas práticas</a>
+        </div>
+        <div aria-hidden="true" style="min-height:140px;display:flex;align-items:center;justify-content:center">
+          <svg width="200" height="120" viewBox="0 0 200 120" role="img" aria-label="Ilustração de roda de cadeira de rodas" xmlns="http://www.w3.org/2000/svg">
+            <rect width="200" height="120" rx="10" fill="#f3f9ff"/>
+            <circle cx="100" cy="60" r="28" stroke="#0b76ef" stroke-width="6" fill="none"/>
+            <circle cx="100" cy="60" r="4" fill="#0b76ef"/>
+          </svg>
+        </div>
+      </section>
+
+      <section class="grid" aria-label="Conteúdo principal">
+        <article class="card" id="sobre" aria-labelledby="sobre-title">
+          <h2 id="sobre-title">Por que a conscientização importa?</h2>
+          <p>Ser cadeirante não é sinônimo de incapacidade social. A maior parte da exclusão ocorre por barreiras físicas, comunicação inadequada e atitudes míopes. A acessibilidade beneficia todo mundo.</p>
+          <ul>
+            <li>Direito de ir e vir — infraestrutura e transporte.</li>
+            <li>Comunicação clara — linguagem direta, legendas e texto alternativo.</li>
+            <li>Respeito ao espaço e autonomia.</li>
+          </ul>
+        </article>
+
+        <aside class="card" id="dicas" aria-labelledby="dicas-title" role="complementary">
+          <h2 id="dicas-title">Dicas práticas (para pessoas e lugares)</h2>
+          <ul>
+            <li><strong>Rampas e portas</strong>: inclinação adequada e passagem mínima de 90 cm.</li>
+            <li><strong>Sinalização</strong>: placas visíveis e contraste alto; evite apenas ícones sem texto.</li>
+            <li><strong>Atendimento</strong>: pergunte "como posso ajudar?" e aceite a resposta.</li>
+            <li><strong>Eventos</strong>: assentos reservados, rota acessível e materiais digitais acessíveis.</li>
+            <li><strong>Comunicação</strong>: legendas, transcrições e descrições de imagens.</li>
+          </ul>
+        </aside>
+
+        <article class="card" id="recursos" aria-labelledby="recursos-title">
+          <h2 id="recursos-title">Recursos úteis</h2>
+          <p>Organizações, guias de acessibilidade e ferramentas que ajudam a planejar espaços e campanhas de inclusão.</p>
+          <ol>
+            <li>Guias municipais de acessibilidade (procure no site da sua cidade).</li>
+            <li>Consultorias em acessibilidade para eventos e obras.</li>
+            <li>Software de legendagem e leitores de tela — aprenda o básico para testar seus conteúdos.</li>
+          </ol>
+        </article>
+
+        <section class="card" aria-labelledby="acao-title">
+          <h2 id="acao-title">Como você pode agir agora</h2>
+          <ul>
+            <li>Reclame com educação quando encontrar barreiras públicas.</li>
+            <li>Divulgue conteúdos criados por pessoas cadeirantes.</li>
+            <li>Peça que seu espaço de trabalho/estudo faça avaliações de acessibilidade.</li>
+            <li>Doe tempo ou dinheiro para projetos locais de inclusão.</li>
+          </ul>
+        </section>
+      </section>
+
+      <section class="card" id="contato" aria-labelledby="contato-title" style="margin-top:18px">
+        <h2 id="contato-title">Contato e relato de experiências</h2>
+        <p>Se quiser compartilhar uma história ou sugerir melhorias para este site, use o formulário abaixo. Todos os campos são opcionais — não force ninguém a repetir experiências traumáticas.</p>
+        <form action="#" method="post" aria-label="Formulário de contato">
+          <label for="nome">Nome (opcional)</label>
+          <input id="nome" name="nome" type="text" autocomplete="name" />
+
+          <label for="email">Email (opcional)</label>
+          <input id="email" name="email" type="email" autocomplete="email" />
+
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="6" placeholder="Conte brevemente sua sugestão ou relato"></textarea>
+
+          <label for="consent">
+            <input id="consent" name="consent" type="checkbox" /> Autorizo citar minha mensagem de forma anônima.
+          </label>
+
+          <button type="submit" class="cta" style="margin-top:10px">Enviar</button>
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+      <div style="max-width:60%">© <strong>Conscientize</strong> — projeto comunitário. Texto e design feitos para facilitar a adaptação. Cite fontes e autores das imagens.</div>
+      <div style="font-size:0.9rem">Versão 1.0 · Acessível: teclas, leitor de tela, alto contraste</div>
+    </div>
+  </footer>
+</body>
+</html>
